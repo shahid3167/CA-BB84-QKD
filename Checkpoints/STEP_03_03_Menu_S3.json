@@ -1,0 +1,10 @@
+{
+    "scenario": "S3",
+    "optimal_test_fraction": 0.053200000000000004,
+    "replication_records": 20,
+    "block_records": 4000,
+    "mean_nominal_yield": 0.19512158707116156,
+    "std_nominal_yield": 0.006614364143085421,
+    "elapsed_seconds": 2.718129447000024,
+    "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+    "scenario": "S1",
+    "realizations": 20,
+    "strategies": 7,
+    "replication_records": 140,
+    "block_records": 28000,
+    "block_verification": true,
+    "replication_verification": true,
+    "elapsed_seconds": 48.851496784000005,
+    "status": "PASS"
+}

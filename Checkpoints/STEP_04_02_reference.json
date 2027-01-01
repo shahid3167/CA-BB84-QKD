@@ -1,0 +1,8 @@
+{
+    "setting": "Reference",
+    "replication_records": 100,
+    "strategy_block_records": 10000,
+    "verification": "PASS",
+    "elapsed_seconds": 19.01818545699996,
+    "status": "PASS"
+}

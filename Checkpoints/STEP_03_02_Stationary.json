@@ -1,0 +1,11 @@
+{
+    "scenario": "Stationary",
+    "realizations": 20,
+    "strategies": 7,
+    "replication_records": 140,
+    "block_records": 28000,
+    "block_verification": true,
+    "replication_verification": true,
+    "elapsed_seconds": 50.92990324700003,
+    "status": "PASS"
+}

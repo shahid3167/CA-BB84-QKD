@@ -1,0 +1,10 @@
+{
+    "scenario": "S2",
+    "optimal_test_fraction": 0.053200000000000004,
+    "replication_records": 20,
+    "block_records": 4000,
+    "mean_nominal_yield": 0.17792234625,
+    "std_nominal_yield": 0.05206056256555744,
+    "elapsed_seconds": 2.0300786970000217,
+    "status": "PASS"
+}

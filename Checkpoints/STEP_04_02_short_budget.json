@@ -1,0 +1,8 @@
+{
+    "setting": "Short budget",
+    "replication_records": 100,
+    "strategy_block_records": 10000,
+    "verification": "PASS",
+    "elapsed_seconds": 17.39428406900015,
+    "status": "PASS"
+}

@@ -1,0 +1,8 @@
+{
+    "setting": "Slow changes",
+    "replication_records": 100,
+    "strategy_block_records": 10000,
+    "verification": "PASS",
+    "elapsed_seconds": 19.29134769899997,
+    "status": "PASS"
+}
