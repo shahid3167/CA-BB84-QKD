@@ -1,0 +1,5 @@
+Strategy,Reproduced_Yield,Manuscript_Yield,Match
+Innovation adaptive,0.0756388,0.0756,True
+Memoryless,0.07876185,0.0788,True
+Static full grid,0.0210133,0.021,True
+Oracle,0.08664495,0.0866,True
