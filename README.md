@@ -1,4 +1,4 @@
-# CA-BB84: Channel-Aware Adaptive Finite-Key Optimization for BB84 QKD
+# Channel-Aware Adaptive Finite-Key Optimization for BB84 QKD
 
 Research implementation accompanying the manuscript **Channel-Aware Adaptive Finite-Key Parameter Optimization for BB84 Quantum Key Distribution**.
 
