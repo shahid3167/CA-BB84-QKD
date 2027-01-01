@@ -1,0 +1,10 @@
+{
+    "step": "03.03",
+    "scenarios": 4,
+    "menu_branches": 47,
+    "replication_records": 80,
+    "strategy_block_records": 16000,
+    "audit_passed": true,
+    "elapsed_seconds": 10.612394224000013,
+    "status": "PASS"
+}

@@ -1,0 +1,16 @@
+{
+    "step": "03.05",
+    "manuscript_tables": [
+        2,
+        3
+    ],
+    "table2_strategies": 7,
+    "table2_scenarios": 4,
+    "table2_performance_cells": 28,
+    "table3_statistical_contrasts": 16,
+    "table2_csv": "/content/drive/MyDrive/CA-BB84/Tables/CSV/Table_2_Comparative_Nominal_Yield.csv",
+    "table3_csv": "/content/drive/MyDrive/CA-BB84/Tables/CSV/Table_3_Paired_Statistical_Comparisons.csv",
+    "table2_latex": "/content/drive/MyDrive/CA-BB84/Tables/LaTeX/Table_2_Comparative_Nominal_Yield.tex",
+    "table3_latex": "/content/drive/MyDrive/CA-BB84/Tables/LaTeX/Table_3_Paired_Statistical_Comparisons.tex",
+    "status": "PASS"
+}

@@ -1,0 +1,15 @@
+Setting,Dataset,Records,Verified_Columns,Match
+Reference,Blocks,10000,19,True
+Reference,Replications,100,15,True
+Slow changes,Blocks,10000,19,True
+Slow changes,Replications,100,15,True
+Fast changes,Blocks,10000,19,True
+Fast changes,Replications,100,15,True
+Short budget,Blocks,10000,19,True
+Short budget,Replications,100,15,True
+Long budget,Blocks,10000,19,True
+Long budget,Replications,100,15,True
+Relaxed secrecy,Blocks,10000,19,True
+Relaxed secrecy,Replications,100,15,True
+Strict secrecy,Blocks,10000,19,True
+Strict secrecy,Replications,100,15,True

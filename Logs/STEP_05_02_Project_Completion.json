@@ -1,0 +1,40 @@
+{
+    "step": "05.02",
+    "timestamp_utc": "2027-01-01T17:51:17.034325+00:00",
+    "notebooks": 5,
+    "notebook_mapping": [
+        {
+            "original": "01-Enviornment_Setup.ipynb",
+            "packaged": "01-Environment_Setup.ipynb"
+        },
+        {
+            "original": "02-Channel_Data_Generation.ipynb",
+            "packaged": "02-Channel_Data_Generation.ipynb"
+        },
+        {
+            "original": "03-Primary_Comparative_Simulation.ipynb",
+            "packaged": "03-Primary_Comparative_Simulation.ipynb"
+        },
+        {
+            "original": "04-Sensitivity_Analysis.ipynb",
+            "packaged": "04-Sensitivity_Analysis.ipynb"
+        },
+        {
+            "original": "05-Final_Audit_and_GitHub.ipynb",
+            "packaged": "05-Final_Audit_and_GitHub.ipynb"
+        }
+    ],
+    "simulation_source_files": 6,
+    "generated_channel_records": 39000,
+    "strategy_block_records": 198000,
+    "strategy_replications": 1340,
+    "manuscript_figures": 5,
+    "manuscript_tables": 4,
+    "packaged_files": 164,
+    "zip_size_mb": 11.286930084228516,
+    "sha256": "0770f4754fa4a46f8c05fb7e0402de60487bd48143712aafe1e7e96d7f575c47",
+    "checksum_verification": "PASS",
+    "github_published": false,
+    "portable_scripts_syntax_checked": true,
+    "status": "PROJECT_COMPLETED"
+}

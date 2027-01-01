@@ -1,0 +1,10 @@
+{
+    "step": "04.01",
+    "sensitivity_conditions": 7,
+    "calibration_channel_records": 4200,
+    "candidate_score_comparisons": 42,
+    "matched_scores": 42,
+    "all_parameter_selections_match": true,
+    "elapsed_seconds": 73.33703200100001,
+    "status": "PASS"
+}

@@ -1,0 +1,14 @@
+{
+    "step": "02.04",
+    "manuscript_table": 1,
+    "N": 200000,
+    "k": 8834,
+    "Q": 0.035,
+    "raw_key_bits": 124767,
+    "secret_key_bits": 38763,
+    "normalized_key_yield": 0.193815,
+    "acceptance_threshold": 309,
+    "matched_table_entries": 9,
+    "matched_acceptance_examples": 3,
+    "status": "PASS"
+}

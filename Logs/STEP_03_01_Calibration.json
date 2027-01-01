@@ -1,0 +1,10 @@
+{
+    "step": "03.01",
+    "scenarios": 4,
+    "calibration_records": 4800,
+    "candidate_score_comparisons": 24,
+    "matched_scores": 24,
+    "all_parameter_selections_match": true,
+    "elapsed_seconds": 79.45139407700003,
+    "status": "PASS"
+}

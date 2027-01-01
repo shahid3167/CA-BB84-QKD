@@ -1,0 +1,16 @@
+{
+    "step": "02.03",
+    "manuscript_figure": 2,
+    "optimal_test_fraction": 0.040400000000000005,
+    "optimal_error_tolerance": 0.034999999999999996,
+    "test_quota": 8080,
+    "secret_key_length": 38702,
+    "acceptance_probability": 0.9947609797462107,
+    "expected_nominal_yield": 0.19249619719068922,
+    "panel_a_records": 1692,
+    "panel_b_records": 12,
+    "panel_c_records": 47,
+    "figure_pdf": "/content/drive/MyDrive/CA-BB84/Figures/PDF/QKD_Finite_Key_Optimization_Landscape.pdf",
+    "figure_jpg": "/content/drive/MyDrive/CA-BB84/Figures/JPG/QKD_Finite_Key_Optimization_Landscape.jpg",
+    "status": "PASS"
+}

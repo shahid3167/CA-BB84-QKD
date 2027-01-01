@@ -1,0 +1,5 @@
+Package,Installed_Version,Reference_Version,Status
+NumPy,2.4.6,2.3.5,VERSION DIFFERENCE
+SciPy,1.16.3,1.17.0,VERSION DIFFERENCE
+Pandas,2.2.3,2.2.3,MATCH
+Matplotlib,3.10.0,Not recorded,NOT RECORDED

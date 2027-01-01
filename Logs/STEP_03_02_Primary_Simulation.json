@@ -1,0 +1,12 @@
+{
+    "step": "03.02",
+    "scenarios": 4,
+    "strategies": 7,
+    "test_realizations": 80,
+    "strategy_replicates": 560,
+    "strategy_block_records": 112000,
+    "audit_column_comparisons": 120,
+    "passed_column_comparisons": 120,
+    "elapsed_seconds": 199.78922900100002,
+    "status": "PASS"
+}

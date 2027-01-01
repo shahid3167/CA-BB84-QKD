@@ -1,0 +1,12 @@
+{
+    "step": "04.02",
+    "conditions": 7,
+    "strategies": 5,
+    "strategy_replications": 700,
+    "sensitivity_strategy_blocks": 70000,
+    "primary_strategy_blocks": 128000,
+    "total_reproduced_strategy_blocks": 198000,
+    "combined_sensitivity_results_match": true,
+    "elapsed_seconds": 133.16828543399993,
+    "status": "PASS"
+}

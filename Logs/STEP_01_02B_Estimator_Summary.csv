@@ -1,0 +1,17 @@
+Scenario,Strategy,Total,Passed,Failed,Pass_Rate_Percent
+S1,Fixed default,4000,4000,0,100.0
+S1,Fixed tuned,4000,4000,0,100.0
+S1,Innovation adaptive,4000,4000,0,100.0
+S1,Memoryless,4000,4000,0,100.0
+S2,Fixed default,4000,4000,0,100.0
+S2,Fixed tuned,4000,4000,0,100.0
+S2,Innovation adaptive,4000,4000,0,100.0
+S2,Memoryless,4000,4000,0,100.0
+S3,Fixed default,4000,4000,0,100.0
+S3,Fixed tuned,4000,4000,0,100.0
+S3,Innovation adaptive,4000,4000,0,100.0
+S3,Memoryless,4000,4000,0,100.0
+Stationary,Fixed default,4000,4000,0,100.0
+Stationary,Fixed tuned,4000,4000,0,100.0
+Stationary,Innovation adaptive,4000,4000,0,100.0
+Stationary,Memoryless,4000,4000,0,100.0

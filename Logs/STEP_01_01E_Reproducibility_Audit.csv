@@ -1,0 +1,73 @@
+Scenario,Seed,Strategy,Metric,Reference,Reproduced,Absolute_Difference,Match
+Stationary,101000,Static full grid,nominal_yield,0.19060735,0.19060735,0.0,True
+Stationary,101000,Static full grid,actual_detected_yield,0.1897296983613202,0.1897296983613202,0.0,True
+Stationary,101000,Static full grid,abort_fraction,0.015,0.015,0.0,True
+Stationary,101000,Static full grid,mean_test_fraction,0.0404,0.0404,0.0,True
+Stationary,101000,Static full grid,gross_bits,7624294.0,7624294.0,0.0,True
+Stationary,101000,Static full grid,total_detected_rounds,40185032.0,40185032.0,0.0,True
+Stationary,101000,Memoryless,nominal_yield,0.18707555,0.18707555,0.0,True
+Stationary,101000,Memoryless,actual_detected_yield,0.1862864081748499,0.1862864081748499,0.0,True
+Stationary,101000,Memoryless,abort_fraction,0.03,0.03,0.0,True
+Stationary,101000,Memoryless,mean_test_fraction,0.0512160000000001,0.05121600000000017,6.938893903907228e-17,True
+Stationary,101000,Memoryless,gross_bits,7483022.0,7483022.0,0.0,True
+Stationary,101000,Memoryless,total_detected_rounds,40169447.0,40169447.0,0.0,True
+Stationary,101000,Innovation adaptive,nominal_yield,0.1878767,0.1878767,0.0,True
+Stationary,101000,Innovation adaptive,actual_detected_yield,0.1870936522598555,0.18709365225985553,2.7755575615628914e-17,True
+Stationary,101000,Innovation adaptive,abort_fraction,0.01,0.01,0.0,True
+Stationary,101000,Innovation adaptive,mean_test_fraction,0.0527520000000001,0.052752000000000195,9.71445146547012e-17,True
+Stationary,101000,Innovation adaptive,gross_bits,7515068.0,7515068.0,0.0,True
+Stationary,101000,Innovation adaptive,total_detected_rounds,40167413.0,40167413.0,0.0,True
+S1,111000,Static full grid,nominal_yield,0.12056265,0.12056265,0.0,True
+S1,111000,Static full grid,actual_detected_yield,0.1200755126508389,0.12007551265083899,8.326672684688674e-17,True
+S1,111000,Static full grid,abort_fraction,0.415,0.415,0.0,True
+S1,111000,Static full grid,mean_test_fraction,0.0532000000000002,0.0532000000000002,0.0,True
+S1,111000,Static full grid,gross_bits,4822506.0,4822506.0,0.0,True
+S1,111000,Static full grid,total_detected_rounds,40162277.0,40162277.0,0.0,True
+S1,111000,Memoryless,nominal_yield,0.15529975,0.15529975,0.0,True
+S1,111000,Memoryless,actual_detected_yield,0.1546822006491832,0.15468220064918323,2.7755575615628914e-17,True
+S1,111000,Memoryless,abort_fraction,0.08,0.08,0.0,True
+S1,111000,Memoryless,mean_test_fraction,0.060176,0.06017600000000004,4.163336342344337e-17,True
+S1,111000,Memoryless,gross_bits,6211990.0,6211990.0,0.0,True
+S1,111000,Memoryless,total_detected_rounds,40159695.0,40159695.0,0.0,True
+S1,111000,Innovation adaptive,nominal_yield,0.14105505,0.14105505,0.0,True
+S1,111000,Innovation adaptive,actual_detected_yield,0.1404729441666677,0.14047294416666775,5.551115123125783e-17,True
+S1,111000,Innovation adaptive,abort_fraction,0.225,0.225,0.0,True
+S1,111000,Innovation adaptive,mean_test_fraction,0.053136,0.05313600000000008,7.632783294297951e-17,True
+S1,111000,Innovation adaptive,gross_bits,5642202.0,5642202.0,0.0,True
+S1,111000,Innovation adaptive,total_detected_rounds,40165756.0,40165756.0,0.0,True
+S2,121000,Static full grid,nominal_yield,0.0210133,0.0210133,0.0,True
+S2,121000,Static full grid,actual_detected_yield,0.0209203519224262,0.020920351922426257,5.551115123125783e-17,True
+S2,121000,Static full grid,abort_fraction,0.93,0.93,0.0,True
+S2,121000,Static full grid,mean_test_fraction,0.0404,0.0404,0.0,True
+S2,121000,Static full grid,gross_bits,840532.0,840532.0,0.0,True
+S2,121000,Static full grid,total_detected_rounds,40177718.0,40177718.0,0.0,True
+S2,121000,Memoryless,nominal_yield,0.07876185,0.07876185,0.0,True
+S2,121000,Memoryless,actual_detected_yield,0.0785059676490447,0.0785059676490447,0.0,True
+S2,121000,Memoryless,abort_fraction,0.095,0.095,0.0,True
+S2,121000,Memoryless,mean_test_fraction,0.0846879999999998,0.08468799999999987,6.938893903907228e-17,True
+S2,121000,Memoryless,gross_bits,3150474.0,3150474.0,0.0,True
+S2,121000,Memoryless,total_detected_rounds,40130376.0,40130376.0,0.0,True
+S2,121000,Innovation adaptive,nominal_yield,0.0756388,0.0756388,0.0,True
+S2,121000,Innovation adaptive,actual_detected_yield,0.0753889703757959,0.07538897037579591,1.3877787807814457e-17,True
+S2,121000,Innovation adaptive,abort_fraction,0.145,0.145,0.0,True
+S2,121000,Innovation adaptive,mean_test_fraction,0.0802719999999999,0.0802719999999999,0.0,True
+S2,121000,Innovation adaptive,gross_bits,3025552.0,3025552.0,0.0,True
+S2,121000,Innovation adaptive,total_detected_rounds,40132555.0,40132555.0,0.0,True
+S3,131000,Static full grid,nominal_yield,0.1306211096724691,0.13062110967246918,8.326672684688674e-17,True
+S3,131000,Static full grid,actual_detected_yield,0.1296456987806362,0.12964569878063623,2.7755575615628914e-17,True
+S3,131000,Static full grid,abort_fraction,0.645,0.645,0.0,True
+S3,131000,Static full grid,mean_test_fraction,0.0404002423495052,0.040400242349505205,6.938893903907228e-18,True
+S3,131000,Static full grid,gross_bits,2723842.0,2723842.0,0.0,True
+S3,131000,Static full grid,total_detected_rounds,21009891.0,21009891.0,0.0,True
+S3,131000,Memoryless,nominal_yield,0.1647454083345322,0.1647454083345322,0.0,True
+S3,131000,Memoryless,actual_detected_yield,0.1637778053222223,0.16377780532222233,2.7755575615628914e-17,True
+S3,131000,Memoryless,abort_fraction,0.295,0.295,0.0,True
+S3,131000,Memoryless,mean_test_fraction,0.1016477634892337,0.1016477634892337,0.0,True
+S3,131000,Memoryless,gross_bits,3435436.0,3435436.0,0.0,True
+S3,131000,Memoryless,total_detected_rounds,20976200.0,20976200.0,0.0,True
+S3,131000,Innovation adaptive,nominal_yield,0.1635105740181268,0.16351057401812688,8.326672684688674e-17,True
+S3,131000,Innovation adaptive,actual_detected_yield,0.1625489449673477,0.16254894496734779,8.326672684688674e-17,True
+S3,131000,Innovation adaptive,abort_fraction,0.28,0.28,0.0,True
+S3,131000,Innovation adaptive,mean_test_fraction,0.1004320675889346,0.10043206758893464,4.163336342344337e-17,True
+S3,131000,Innovation adaptive,gross_bits,3409686.0,3409686.0,0.0,True
+S3,131000,Innovation adaptive,total_detected_rounds,20976365.0,20976365.0,0.0,True

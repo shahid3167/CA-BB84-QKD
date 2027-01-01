@@ -1,0 +1,12 @@
+Experiment,Records,Seed_Match,Block_Match,Budget_Match,QBER_Match,Maximum_QBER_Difference,Passed
+Stationary,4000,True,True,True,True,0.0,True
+S1,4000,True,True,True,True,0.0,True
+S2,4000,True,True,True,True,0.0,True
+S3,4000,True,True,True,True,9.8879238130678e-17,True
+Fast changes,2000,True,True,True,True,0.0,True
+Long budget,2000,True,True,True,True,0.0,True
+Reference,2000,True,True,True,True,0.0,True
+Relaxed secrecy,2000,True,True,True,True,0.0,True
+Short budget,2000,True,True,True,True,0.0,True
+Slow changes,2000,True,True,True,True,0.0,True
+Strict secrecy,2000,True,True,True,True,0.0,True

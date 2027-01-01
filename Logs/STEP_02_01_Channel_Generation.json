@@ -1,0 +1,18 @@
+{
+    "step": "02.01",
+    "timestamp_utc": "2027-01-01T16:18:35.100012+00:00",
+    "primary_records": 20800,
+    "sensitivity_records": 18200,
+    "total_records": 39000,
+    "primary_split": {
+        "Calibration": 4800,
+        "Test": 16000
+    },
+    "sensitivity_split": {
+        "Calibration": 4200,
+        "Test": 14000
+    },
+    "verified_test_channel_records": 30000,
+    "verified_experiments": 11,
+    "status": "PASS"
+}

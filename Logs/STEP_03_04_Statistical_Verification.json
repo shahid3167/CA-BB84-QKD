@@ -1,0 +1,12 @@
+{
+    "step": "03.04",
+    "total_primary_strategy_blocks": 128000,
+    "total_strategy_replications": 640,
+    "comparative_strategies": 8,
+    "paired_contrasts": 28,
+    "bootstrap_resamples": 10000,
+    "manuscript_table3_contrasts": 16,
+    "combined_results_match": true,
+    "statistical_results_match": true,
+    "status": "PASS"
+}

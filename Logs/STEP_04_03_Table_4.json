@@ -1,0 +1,10 @@
+{
+    "step": "04.03",
+    "manuscript_table": 4,
+    "sensitivity_conditions": 7,
+    "strategies": 5,
+    "sensitivity_replications": 700,
+    "matched_table_cells": 35,
+    "total_table_cells": 35,
+    "status": "PASS"
+}

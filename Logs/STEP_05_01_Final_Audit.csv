@@ -1,0 +1,43 @@
+Category,Item,Status,Records
+Completion report,STEP_01_01E_Reproducibility_Audit.json,PASS,
+Completion report,STEP_01_02A_Formula_Audit.json,PASS,
+Completion report,STEP_01_02B_Estimator_Audit.json,PASS,
+Completion report,STEP_02_01_Channel_Generation.json,PASS,
+Completion report,STEP_02_02_Channel_Visualization.json,PASS,
+Completion report,STEP_02_03_Figure_2.json,PASS,
+Completion report,STEP_02_04_Table_1.json,PASS,
+Completion report,STEP_03_01_Calibration.json,PASS,
+Completion report,STEP_03_02_Primary_Simulation.json,PASS,
+Completion report,STEP_03_03_Menu_Simulation.json,PASS,
+Completion report,STEP_03_04_Statistical_Verification.json,PASS,
+Completion report,STEP_03_05_Tables_2_3.json,PASS,
+Completion report,STEP_03_06A_Figure_3.json,PASS,
+Completion report,STEP_03_06B_Figure_4.json,PASS,
+Completion report,STEP_04_01_Calibration.json,PASS,
+Completion report,STEP_04_02_Sensitivity_Simulation.json,PASS,
+Completion report,STEP_04_03_Table_4.json,PASS,
+Completion report,STEP_04_04_Figure_5.json,PASS,
+Primary,blocks_S1.csv.gz,PASS,28000.0
+Primary,blocks_S2.csv.gz,PASS,28000.0
+Primary,blocks_S3.csv.gz,PASS,28000.0
+Primary,blocks_Stationary.csv.gz,PASS,28000.0
+Current-block menu,menu_blocks_S1.csv.gz,PASS,4000.0
+Current-block menu,menu_blocks_S2.csv.gz,PASS,4000.0
+Current-block menu,menu_blocks_S3.csv.gz,PASS,4000.0
+Current-block menu,menu_blocks_Stationary.csv.gz,PASS,4000.0
+Sensitivity,sensitivity_blocks_fast_changes.csv.gz,PASS,10000.0
+Sensitivity,sensitivity_blocks_long_budget.csv.gz,PASS,10000.0
+Sensitivity,sensitivity_blocks_reference.csv.gz,PASS,10000.0
+Sensitivity,sensitivity_blocks_relaxed_secrecy.csv.gz,PASS,10000.0
+Sensitivity,sensitivity_blocks_short_budget.csv.gz,PASS,10000.0
+Sensitivity,sensitivity_blocks_slow_changes.csv.gz,PASS,10000.0
+Sensitivity,sensitivity_blocks_strict_secrecy.csv.gz,PASS,10000.0
+Manuscript figure,Figure 1: Adaptive_QKD_System_Diagram,PASS,
+Manuscript figure,Figure 2: QKD_Finite_Key_Optimization_Landscape,PASS,
+Manuscript figure,Figure 3: QKD_Validation_Comparative_Results,PASS,
+Manuscript figure,Figure 4: QKD_Markov_Blockwise_Trajectory,PASS,
+Manuscript figure,Figure 5: QKD_Channel_Security_Sensitivity,PASS,
+Manuscript table,Table_1_Finite_Key_Example,PASS,
+Manuscript table,Table_2_Comparative_Nominal_Yield,PASS,
+Manuscript table,Table_3_Paired_Statistical_Comparisons,PASS,
+Manuscript table,Table_4_Sensitivity_Analysis,PASS,

@@ -1,0 +1,12 @@
+{
+    "step": "04.04",
+    "manuscript_figure": 5,
+    "sensitivity_conditions": 7,
+    "strategies": 5,
+    "panels": 3,
+    "plotted_data_points": 45,
+    "verified_adaptive_means": 7,
+    "figure_pdf": "/content/drive/MyDrive/CA-BB84/Figures/PDF/QKD_Channel_Security_Sensitivity.pdf",
+    "figure_jpg": "/content/drive/MyDrive/CA-BB84/Figures/JPG/QKD_Channel_Security_Sensitivity.jpg",
+    "status": "PASS"
+}

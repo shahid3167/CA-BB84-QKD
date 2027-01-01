@@ -1,0 +1,22 @@
+{
+    "step": "02.02",
+    "primary_test_records": 16000,
+    "sensitivity_test_records": 14000,
+    "visualized_scenarios": [
+        "Stationary",
+        "S1",
+        "S2",
+        "S3"
+    ],
+    "selected_seeds": {
+        "Stationary": 101000,
+        "S1": 111000,
+        "S2": 121000,
+        "S3": 131000
+    },
+    "figure_pdf": "/content/drive/MyDrive/CA-BB84/Figures/PDF/STEP_02_02_Synthetic_Channel_Profiles.pdf",
+    "figure_jpg": "/content/drive/MyDrive/CA-BB84/Figures/JPG/STEP_02_02_Synthetic_Channel_Profiles.jpg",
+    "primary_statistics": "/content/drive/MyDrive/CA-BB84/Tables/CSV/STEP_02_02_Primary_Channel_Statistics.csv",
+    "sensitivity_statistics": "/content/drive/MyDrive/CA-BB84/Tables/CSV/STEP_02_02_Sensitivity_Channel_Statistics.csv",
+    "status": "PASS"
+}

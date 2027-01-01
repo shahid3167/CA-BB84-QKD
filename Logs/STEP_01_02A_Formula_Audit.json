@@ -1,0 +1,34 @@
+{
+    "step": "01.02A",
+    "budgets": [
+        20000,
+        60000,
+        100000,
+        200000,
+        600000
+    ],
+    "qber_values": [
+        0.015,
+        0.02,
+        0.03,
+        0.04,
+        0.05,
+        0.06
+    ],
+    "candidates_per_budget": 1692,
+    "total_audit_checks": 60,
+    "passed_checks": 60,
+    "failed_checks": 0,
+    "stationary_benchmark": {
+        "N": 200000,
+        "qber": 0.03,
+        "rho": 0.040400000000000005,
+        "Q": 0.034999999999999996,
+        "k": 8080,
+        "n": 127680,
+        "secret_key_length": 38702,
+        "acceptance_probability": 0.9947609797462754,
+        "expected_nominal_yield": 0.19249619719070174
+    },
+    "status": "PASS"
+}

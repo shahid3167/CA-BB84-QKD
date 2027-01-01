@@ -1,0 +1,17 @@
+{
+    "step": "03.06B",
+    "manuscript_figure": 4,
+    "scenario": "S2",
+    "seed": 121000,
+    "blocks": 200,
+    "terminal_yields": {
+        "Innovation adaptive": 0.0756388,
+        "Memoryless": 0.07876185,
+        "Static full grid": 0.0210133,
+        "Oracle": 0.08664495
+    },
+    "all_manuscript_yields_match": true,
+    "figure_pdf": "/content/drive/MyDrive/CA-BB84/Figures/PDF/QKD_Markov_Blockwise_Trajectory.pdf",
+    "figure_jpg": "/content/drive/MyDrive/CA-BB84/Figures/JPG/QKD_Markov_Blockwise_Trajectory.jpg",
+    "status": "PASS"
+}
