@@ -1,0 +1,10 @@
+Quantity,Value
+Key bits n,"124,767"
+Basis probability p_x,0.790
+Deviation mu,0.0544
+Phase-error bound Q + mu,0.0894
+Entropy-adjusted key bits,"70,560"
+Reconciliation leakage L_EC,"31,679"
+Finite-size penalty,117.3
+Key length ell,"38,763"
+Yield R_K,0.194

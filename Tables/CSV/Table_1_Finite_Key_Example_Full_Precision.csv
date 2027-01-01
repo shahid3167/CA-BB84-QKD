@@ -1,0 +1,12 @@
+Quantity,Symbol,Computed_Value
+Raw key bits,n,124767.0
+Basis probability,p_x,0.78983316009195
+Finite-sample deviation,mu,0.05440061921648843
+Phase-error bound,Q_plus_mu,0.08940061921648843
+Binary phase entropy,h2,0.43446599157666316
+Entropy-adjusted key bits,n_times_one_minus_h2,70559.98162895447
+Reconciliation leakage,L_EC,31679.0
+Finite-size penalty,Security_penalty,117.26748332105768
+Secret key length,ell,38763.0
+Normalized key yield,R_K,0.193815
+Maximum accepted test errors,m,309.0
